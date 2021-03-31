@@ -1,8 +1,11 @@
 # Welcome to the DIY-Ideas-With-Mosfet---LED-Brightness-Controller-With-Push-Switch-__-JLCPCB wiki!
 
 Thanks To JLCPCB
+
 $2 For 1-4 Layer PCBs.
+
 Get SMT Coupons: https://jlcpcb.com/RTA
+
 
 In This Project, We’ll Teach You to make A Adjustable Voltage Regulator Circuit With Push Switch. It Is Also Possible To Make This Circuit Using Potentiometer, But We Follow A Unique Method To Make This Circuit. 
 
